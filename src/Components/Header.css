@@ -625,3 +625,8 @@ h1, h2, h3, .hero-title, .hero-2-title, .section-title {
     align-items: center;
   }
 }
+@media screen and (max-width:650px){
+ .whatsapp-float{
+  display:none;
+ } 
+}
